@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leyla — Web Tasarımı Ödev Sayfası</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: Georgia, "Times New Roman", serif;
+            background-color: #fdf8f6;
+            color: #3b1d2a;
+            line-height: 1.65;
+        }
+        .duzen {
+            max-width: 1080px;
+            margin: 0 auto;
+            padding: 28px 20px 48px 20px;
+            display: flex;
+            gap: 24px;
+            align-items: flex-start;
+        }
+        .yan-panel {
+            width: 250px;
+            flex-shrink: 0;
+            background-color: #4a1d35;
+            color: #fdf2f8;
+            border-radius: 16px;
+            padding: 24px 18px;
+            position: sticky;
+            top: 24px;
+        }
+        .yan-panel h1 {
+            font-size: 26px;
+            color: #ffffff;
+            margin-bottom: 6px;
+        }
+        .yan-panel p {
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 13px;
+            color: #f5d0fe;
+            margin-bottom: 18px;
+        }
+        .yan-menu {
+            list-style-type: none;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        .yan-menu li {
+            margin-bottom: 6px;
+        }
+        .yan-menu a {
+            display: block;
+            padding: 7px 11px;
+            border-radius: 8px;
+            color: #fce7f3;
+            text-decoration: none;
+            font-size: 13px;
+            font-weight: bold;
+            background-color: rgba(255, 255, 255, 0.08);
+        }
+        .yan-menu a:hover {
+            background-color: #be185d;
+            color: #ffffff;
+        }
+        .ana-alan {
+            flex: 1;
+            min-width: 0;
+        }
+        .giris-serit {
+            background-color: #ffffff;
+            border: 1px solid #f3dce6;
+            border-top: 4px solid #be185d;
+            border-radius: 14px;
+            padding: 22px 24px;
+            margin-bottom: 20px;
+        }
+        .giris-serit h2 {
+            font-size: 22px;
+            color: #4a1d35;
+            margin-bottom: 6px;
+        }
+        .giris-serit p {
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 14px;
+            color: #6b4c5a;
+        }
+        .hafta-blok {
+            background-color: #ffffff;
+            border: 1px solid #f0dbe4;
+            border-radius: 14px;
+            padding: 18px 22px;
+            margin-bottom: 14px;
+        }
+        .hafta-ust {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+            margin-bottom: 10px;
+            border-bottom: 1px solid #f8e8ef;
+            padding-bottom: 8px;
+        }
+        .hafta-ust h3 {
+            font-size: 18px;
+            color: #4a1d35;
+        }
+        .odev-baglanti {
+            list-style-type: none;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        .odev-baglanti li {
+            margin-bottom: 8px;
+        }
+        .odev-baglanti li:last-child {
+            margin-bottom: 0;
+        }
+        .odev-baglanti a {
+            display: block;
+            padding: 10px 14px;
+            background-color: #fdf8fa;
+            border: 1px solid #f1d9e4;
+            border-radius: 9px;
+            color: #3b1d2a;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 14px;
+        }
+        .odev-baglanti a:hover {
+            background-color: #fce7f3;
+            border-color: #be185d;
+            color: #831843;
+        }
+        .kisa-not {
+            display: block;
+            font-weight: normal;
+            font-size: 12px;
+            color: #7c5c6b;
+            margin-top: 2px;
+        }
+        .alt-yazi {
+            text-align: center;
+            margin-top: 24px;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 13px;
+            color: #7c5c6b;
+        }
+        .alt-yazi a {
+            color: #9d174d;
+            font-weight: bold;
+            text-decoration: none;
+        }
+        @media (max-width: 780px) {
+            .duzen {
+                flex-direction: column;
+            }
+            .yan-panel {
+                width: 100%;
+                position: static;
+            }
+        }
+    </style>
+</head>
+<body id="tepe">
+    <div class="duzen">
+        <aside class="yan-panel">
+            <h1>Leyla</h1>
+            <p>Web Tasarımının Temelleri — Haftalık Ödev ve Uygulama Rehberi</p>
+            <ul class="yan-menu">
+                <li><a href="#w1">1. Hafta — Kedi Irkı</a></li>
+                <li><a href="#w2">2. Hafta — Web &amp; Etiketler</a></li>
+                <li><a href="#w3">3. Hafta — Linkler</a></li>
+                <li><a href="#w4">4. Hafta — CSS &amp; IE</a></li>
+                <li><a href="#w5">5. Hafta — CSS Seçiciler</a></li>
+                <li><a href="#w6">6. Hafta — Kutu Modeli</a></li>
+                <li><a href="#w7">7. Hafta — Flexbox Site</a></li>
+                <li><a href="#w9">9. Hafta — Bootstrap 5</a></li>
+                <li><a href="#w10">10. Hafta — Kulüp &amp; Koyu</a></li>
+                <li><a href="#w11">11. Hafta — Kafe Menü</a></li>
+                <li><a href="#w12">12. Hafta — Tırnak Stüdyosu</a></li>
+            </ul>
+        </aside>
+
+        <main class="ana-alan">
+            <div class="giris-serit">
+                <h2>Dönem İçi Web Tasarımı Çalışmaları</h2>
+                <p>Aşağıdaki listeden her haftanın ödev ve uygulama sayfalarına ulaşabilir, her sayfanın içindeki ana menü bağlantısıyla buraya geri dönebilirsiniz.</p>
+            </div>
+
+            <section class="hafta-blok" id="w1">
+                <div class="hafta-ust">
+                    <h3>1. Hafta — Temel HTML</h3>
+                </div>
+                <ul class="odev-baglanti">
+                    <li>
+                        <a href="hafta1/index.html">
+                            British Shorthair Kedisi Hakkında
+                            <span class="kisa-not">Genel bilgiler, ırk karşılaştırma tablosu, bakım adımları ve fotoğraf galerisi</span>
+                        </a>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="hafta-blok" id="w2">
+                <div class="hafta-ust">
+                    <h3>2. Hafta — Web Terimleri ve HTML Etiketleri</h3>
+                </div>
+                <ul class="odev-baglanti">
+                    <li>
+                        <a href="hafta2/index.html">
+                            İnternet ve Web Kavramları
+                            <span class="kisa-not">İnternet, İntranet, IP, WWW, Domain, Server, Client, HTTP/HTTPS, FTP, E-posta</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="hafta2/html_tags.html">
+                            HTML Temel Etiketler
+                            <span class="kisa-not">Sayfa iskeleti, metin biçimlendirme, bağlantı ve resim etiketleri</span>
+                        </a>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="hafta-blok" id="w3">
+                <div class="hafta-ust">
+                    <h3>3. Hafta — HTML Bağlantıları</h3>
+                </div>
+                <ul class="odev-baglanti">
+                    <li>
+                        <a href="hafta3/index.html">
+                            Site İçi, Site Dışı ve Özel Linkler
+                            <span class="kisa-not">Göreli/mutlak yollar, target özniteliği, sayfa içi çapa, mailto/tel ve görsel link</span>
+                        </a>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="hafta-blok" id="w4">
+                <div class="hafta-ust">
+                    <h3>4. Hafta — CSS'e Giriş ve Tarayıcılar</h3>
+                </div>
+                <ul class="odev-baglanti">
+                    <li>
+                        <a href="hafta4/css.html">
+                            CSS'e Giriş Ders Notu
+                            <span class="kisa-not">CSS yazım kuralları, 3 ekleme yöntemi, temel özellikler ve faydaları</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="hafta4/ie.html">
+                            Internet Explorer ve Web Standartları
+                            <span class="kisa-not">Tarayıcı savaşları, eski IE CSS sorunları ve modern tarayıcılar</span>
+                        </a>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="hafta-blok" id="w5">
+                <div class="hafta-ust">
+                    <h3>5. Hafta — CSS Seçiciler ve Harici Stil</h3>
+                </div>
+                <ul class="odev-baglanti">
+                    <li>
+                        <a href="hafta5/index.html">
+                            CSS Seçiciler ve Float Kutular
+                            <span class="kisa-not">Komşu seçiciler (h1+p), ID/sınıf kuralları ve float yerleşimi</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="hafta5/sayfa1.html">
+                            3 Sayfalı Harici CSS Uygulaması
+                            <span class="kisa-not">Ortak pages.css kullanımı ve sayfa içi stil farklılıkları</span>
+                        </a>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="hafta-blok" id="w6">
+                <div class="hafta-ust">
+                    <h3>6. Hafta — Kutu Modeli ve Dikey Menülü Site</h3>
+                </div>
+                <ul class="odev-baglanti">
+                    <li>
+                        <a href="hafta6/kutular.html">
+                            CSS Kutu Modeli (Box Model)
+                            <span class="kisa-not">Content, padding, border, margin katmanları ve box-sizing</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="hafta6/site-odevi/index.html">
+                            Botanik Bahçe — Ev Bitkileri Kulübü
+                            <span class="kisa-not">4 sayfalık, banner'lı, float tabanlı dikey menülü site ödevi</span>
+                        </a>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="hafta-blok" id="w7">
+                <div class="hafta-ust">
+                    <h3>7. Hafta — Çok Sayfalı Yatay Menülü Site</h3>
+                </div>
+                <ul class="odev-baglanti">
+                    <li>
+                        <a href="hafta7/index.html">
+                            Lezzet Defteri — Ev Yemekleri ve Mutfak Rehberi
+                            <span class="kisa-not">Özel Flexbox CSS ile hazırlanmış 7 sayfalık yatay menülü site</span>
+                        </a>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="hafta-blok" id="w9">
+                <div class="hafta-ust">
+                    <h3>9. Hafta — Bootstrap 5 Portfolyo ve Ürün</h3>
+                </div>
+                <ul class="odev-baglanti">
+                    <li>
+                        <a href="hafta9/portfolyo.html">
+                            Leyla — Bootstrap Portfolyo
+                            <span class="kisa-not">Kişisel tanıtım, yetenekler, projeler ve iletişim formu</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="hafta9/urun.html">
+                            Nova Watch X1
+                            <span class="kisa-not">Carousel, paketler, karşılaştırma tablosu, SSS ve sipariş modalı</span>
+                        </a>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="hafta-blok" id="w10">
+                <div class="hafta-ust">
+                    <h3>10. Hafta — Bootstrap Koyu Tema ve Kulüp</h3>
+                </div>
+                <ul class="odev-baglanti">
+                    <li>
+                        <a href="hafta10/odev1.html">
+                            Koyu Tema ve İlerleme Çubuğu
+                            <span class="kisa-not">Sabit yan menü, kartlar ve etkileşimli progress bar</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="hafta10/kulup/index.html">
+                            Programlama Kulübü (4 Sayfalık Site)
+                            <span class="kisa-not">Bootstrap grid ve dikey list-group menülü kulüp projesi</span>
+                        </a>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="hafta-blok" id="w11">
+                <div class="hafta-ust">
+                    <h3>11. Hafta — Bootstrap Kafe Sitesi</h3>
+                </div>
+                <ul class="odev-baglanti">
+                    <li>
+                        <a href="hafta11/kafe.html">
+                            Kahve Köşesi
+                            <span class="kisa-not">Bootstrap kart düzeni ve kahve tema renkleriyle menü sayfası</span>
+                        </a>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="hafta-blok" id="w12">
+                <div class="hafta-ust">
+                    <h3>12. Hafta — Tırnak Bakım &amp; Güzellik Stüdyosu</h3>
+                </div>
+                <ul class="odev-baglanti">
+                    <li>
+                        <a href="hafta12/index.html">
+                            Leyla Nail Studio — Manikür, Pedikür &amp; Protez Tırnak
+                            <span class="kisa-not">Hizmet kataloğu, canlı filtreleme, bakım paketleri, hijyen standartları ve online randevu modalı</span>
+                        </a>
+                    </li>
+                </ul>
+            </section>
+
+            <div class="alt-yazi">
+                <p><a href="#tepe">Yukarı Dön</a> &bull; &copy; 2026 Leyla — Web Tasarımının Temelleri</p>
+            </div>
+        </main>
+    </div>
+</body>
+</html>
